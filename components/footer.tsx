@@ -64,7 +64,7 @@ const Footer = () => {
                   href="mailto:kunakatadiwanashe@gmail.com"
                   className="hover:text-white break-all"
                 >
-                  info@aurasafaris.co.zw
+                  info@auratoursandsafaris.com
                 </a>
               </li>
               <li>
